@@ -38,13 +38,19 @@ sends **Google Consent Mode v2** signals.
 
 ## Setup
 
-1. In GTM, open **Templates → Search Gallery**, find **CookiePilot CMP** and add it
-   to the workspace. (Before Gallery approval: **Templates → New → ⋮ → Import**
-   and choose `template.tpl` from this repository.)
-2. Create a tag with the **CookiePilot CMP** template.
+1. Open the template in the
+   [Community Template Gallery](https://tagmanager.google.com/gallery/#/owners/mlcode-it/templates/cookiepilot-gtm-template),
+   or in GTM go to **Templates → Tag Templates → Search Gallery** and search for
+   **CookiePilot**. Click **Add to workspace**, review the permissions and click **Add**.
+   If the search shows two entries with this name, choose the one **by mlcode-it**.
+2. Go to **Tags → New → Tag Configuration → CookiePilot CMP**.
 3. Paste the domain **API key** (`cp_live_…`).
 4. Set the trigger to **Consent Initialization – All Pages**.
-5. Publish the container.
+5. Check the tag in **Preview**, then publish the container.
+
+No access to the Gallery? Import `template.tpl` from this repository instead:
+**Templates → Tag Templates → New → ⋮ → Import**. A manually imported template
+does not get the Gallery's update notices.
 
 | Field | Required | Description |
 |---|---|---|
@@ -122,9 +128,18 @@ CookiePilot i wysyła sygnały **Google Consent Mode v2**: ustawia domyślne
 `denied` przed innymi tagami, przywraca zapisaną decyzję powracającego
 odwiedzającego i ładuje baner z CDN.
 
-1. W GTM otwórz **Szablony → Szukaj w galerii**, znajdź **CookiePilot CMP** i dodaj go.
-2. Utwórz tag z tego szablonu i wklej klucz API domeny (`cp_live_…`) z panelu
-   CookiePilot (**Domena → Instalacja → Google Tag Manager**).
-3. Ustaw regułę **Consent Initialization – All Pages** i opublikuj kontener.
+1. Otwórz szablon w
+   [galerii szablonów społeczności](https://tagmanager.google.com/gallery/#/owners/mlcode-it/templates/cookiepilot-gtm-template)
+   albo w GTM przejdź do **Szablony → Szablony tagów → Szukaj w galerii** i wpisz
+   **CookiePilot**. Kliknij **Dodaj do obszaru roboczego**, przejrzyj uprawnienia
+   i kliknij **Dodaj**. Jeśli widzisz dwa wpisy o tej nazwie, wybierz ten **od mlcode-it**.
+2. Przejdź do **Tagi → Nowy → Konfiguracja tagu → CookiePilot CMP** i wklej klucz API
+   domeny (`cp_live_…`) z panelu CookiePilot (**Domena → Instalacja → Google Tag Manager**).
+3. Ustaw regułę **Consent Initialization – All Pages**, sprawdź tag w **Podglądzie**
+   i opublikuj kontener.
+
+Nie masz dostępu do galerii? Zaimportuj `template.tpl` z tego repozytorium:
+**Szablony → Szablony tagów → Nowy → ⋮ → Importuj**. Szablon zaimportowany ręcznie
+nie dostaje powiadomień o aktualizacjach z galerii.
 
 Instrukcja krok po kroku: <https://cookiepilot.io/integracje/google-tag-manager?utm_source=gtm-gallery&utm_medium=marketplace&utm_content=github-readme>
